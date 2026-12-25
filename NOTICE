@@ -1,0 +1,10 @@
+Joint Contact
+An independent research implementation of NEXT and FIRST from
+Oh et al., FACTR 2: Learning Force Sensing and Force-Aware Policies for Any Robot Arm.
+https://arxiv.org/abs/2606.12406
+Reference software: https://github.com/philiphan0109/factr2_next (Apache-2.0).
+
+The code has been reimplemented for a standalone, variable-joint Python package.
+Changes relative to the reference include portable HDF5 ingestion, current targets,
+low-variance angle handling, passive adapters and episode-aware phase sampling.
+No robot SDK, training data or trained weights are distributed.

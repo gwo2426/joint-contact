@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "joint-contact"
+version = "0.1.0"
+description = "Learn free motion and detect contact candidates from robot joint telemetry"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.6", "h5py>=3.8"]
+
+[project.urls]
+Repository = "https://github.com/gwo2426/joint-contact"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+can = ["python-can>=4.3"]
+
+[project.scripts]
+joint-contact = "joint_contact.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
