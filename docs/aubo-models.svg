@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="355" viewBox="0 0 1080 355" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">AUBO C5 model comparison by target</title><desc id="desc">Six-joint validation MAE. V6 had the smallest torque error and V5 the smallest current error. Axes use different units.</desc>
+<rect x="0" y="0" width="1080" height="355" rx="16" fill="#F6F9FC" stroke="none"/>
+<text x="36" y="37" text-anchor="start" font-size="16" font-weight="700" letter-spacing="1.35" fill="#007E74">AUBO C5    /    60 s VALIDATION     •     5,948 WINDOWS</text>
+<text x="36" y="79" text-anchor="start" font-size="29" font-weight="700" letter-spacing="0" fill="#102B43">Mean absolute error across six joints</text>
+<path d="M616 106 L616 330" stroke="#D9E3EC" stroke-width="1"/>
+<text x="36" y="128" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#102B43">Torque  (N·m)</text>
+<text x="36" y="174" text-anchor="start" font-size="20" font-weight="700" letter-spacing="0" fill="#47627A">V1</text>
+<rect x="90" y="157" width="390" height="20" rx="3" fill="#E5ECF3" stroke="none"/>
+<rect x="90" y="157" width="374.19" height="20" rx="3" fill="#6282B3" stroke="none"/>
+<text x="504" y="174" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#102B43">2.878</text>
+<text x="36" y="221" text-anchor="start" font-size="20" font-weight="700" letter-spacing="0" fill="#47627A">V2</text>
+<rect x="90" y="204" width="390" height="20" rx="3" fill="#E5ECF3" stroke="none"/>
+<rect x="90" y="204" width="310.55" height="20" rx="3" fill="#6282B3" stroke="none"/>
+<text x="504" y="221" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#102B43">2.389</text>
+<text x="36" y="268" text-anchor="start" font-size="20" font-weight="700" letter-spacing="0" fill="#47627A">V4</text>
+<rect x="90" y="251" width="390" height="20" rx="3" fill="#E5ECF3" stroke="none"/>
+<rect x="90" y="251" width="96.21" height="20" rx="3" fill="#6282B3" stroke="none"/>
+<text x="504" y="268" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#102B43">0.740</text>
+<text x="36" y="315" text-anchor="start" font-size="20" font-weight="700" letter-spacing="0" fill="#007E74">V6</text>
+<rect x="90" y="298" width="390" height="20" rx="3" fill="#E5ECF3" stroke="none"/>
+<rect x="90" y="298" width="86.48" height="20" rx="3" fill="#007E74" stroke="none"/>
+<text x="504" y="315" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#007E74">0.665</text>
+<text x="650" y="128" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#102B43">Current  (A)</text>
+<text x="650" y="174" text-anchor="start" font-size="20" font-weight="700" letter-spacing="0" fill="#47627A">V3</text>
+<rect x="704" y="157" width="240" height="20" rx="3" fill="#E5ECF3" stroke="none"/>
+<rect x="704" y="157" width="216.27" height="20" rx="3" fill="#6282B3" stroke="none"/>
+<text x="968" y="174" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#102B43">0.225</text>
+<text x="650" y="221" text-anchor="start" font-size="20" font-weight="700" letter-spacing="0" fill="#007E74">V5</text>
+<rect x="704" y="204" width="240" height="20" rx="3" fill="#E5ECF3" stroke="none"/>
+<rect x="704" y="204" width="90.92" height="20" rx="3" fill="#007E74" stroke="none"/>
+<text x="968" y="221" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#007E74">0.095</text>
+<text x="650" y="286" text-anchor="start" font-size="18" font-weight="700" letter-spacing="0" fill="#47627A">Lower is better within each panel.</text>
+<text x="650" y="315" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#47627A">Each scale starts at zero.</text>
+</svg>

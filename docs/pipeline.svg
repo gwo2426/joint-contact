@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="384" viewBox="0 0 1080 384" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">From joint feedback to contact candidates</title><desc id="desc">Train on free motion. At inference subtract predicted free load from measured load. Detect contact candidates and sample reviewed demonstrations offline.</desc>
+<rect x="0" y="0" width="1080" height="384" rx="16" fill="#F6F9FC" stroke="none"/>
+<rect x="0" y="0" width="1080" height="384" rx="16" fill="#102B43" stroke="none"/>
+<text x="32" y="40" text-anchor="start" font-size="17" font-weight="700" letter-spacing="1.45" fill="#70DFCA">01   /   TRAIN ON FREE MOTION</text>
+<text x="386" y="40" text-anchor="start" font-size="21" font-weight="700" letter-spacing="0" fill="#F5FCFF">Fit a 2-layer LSTM to predict each joint’s torque or current.</text>
+<path d="M32 65 L1048 65" stroke="#36546B" stroke-width="1"/>
+<text x="32" y="100" text-anchor="start" font-size="17" font-weight="700" letter-spacing="1.45" fill="#70DFCA">02   /   ESTIMATE AT EACH STEP</text>
+<text x="1048" y="100" text-anchor="end" font-size="18" font-weight="400" letter-spacing="0" fill="#D7E8FA">100 Hz    •    50-frame history</text>
+<rect x="32" y="123" width="226" height="119" rx="11" fill="#F7FAFD" stroke="none"/>
+<text x="49" y="156" text-anchor="start" font-size="22" font-weight="700" letter-spacing="0" fill="#102B43">Joint history</text>
+<text x="49" y="188" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#102B43">Position, velocity,</text>
+<text x="49" y="214" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#102B43">tracking error</text>
+<rect x="298" y="123" width="210" height="119" rx="11" fill="#D9F8F1" stroke="none"/>
+<text x="315" y="156" text-anchor="start" font-size="22" font-weight="700" letter-spacing="0" fill="#007E74">NEXT</text>
+<text x="315" y="188" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#102B43">Predict the</text>
+<text x="315" y="214" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#102B43">free-motion load</text>
+<rect x="548" y="123" width="227" height="119" rx="11" fill="#F7FAFD" stroke="none"/>
+<text x="565" y="156" text-anchor="start" font-size="22" font-weight="700" letter-spacing="0" fill="#102B43">Residual</text>
+<text x="565" y="188" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#102B43">Measured load</text>
+<text x="565" y="214" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#102B43">− prediction</text>
+<rect x="815" y="123" width="233" height="119" rx="11" fill="#FFEDDC" stroke="none"/>
+<text x="832" y="156" text-anchor="start" font-size="22" font-weight="700" letter-spacing="0" fill="#C05120">Contact candidate</text>
+<text x="832" y="188" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#102B43">Sum |residuals|</text>
+<text x="832" y="214" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#102B43">Apply hysteresis</text>
+<path d="M264 182 L290 182" stroke="#C0D7E8" stroke-width="2.6"/>
+<polyline points="281.00,188.00 290.00,182.00 281.00,176.00" fill="none" stroke="#C0D7E8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M514 182 L540 182" stroke="#C0D7E8" stroke-width="2.6"/>
+<polyline points="531.00,188.00 540.00,182.00 531.00,176.00" fill="none" stroke="#C0D7E8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M781 182 L807 182" stroke="#C0D7E8" stroke-width="2.6"/>
+<polyline points="798.00,188.00 807.00,182.00 798.00,176.00" fill="none" stroke="#C0D7E8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="281" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="#E5F4FB">Same-frame measurement</text>
+<text x="312" y="281" text-anchor="start" font-size="18" font-weight="400" letter-spacing="0" fill="#BDD4E6">Joint torque (N·m) or current (A)</text>
+<path d="M591 274 L661 274" stroke="#9DBDD7" stroke-width="2.6"/>
+<path d="M661 274 L661 249" stroke="#9DBDD7" stroke-width="2.6"/>
+<polyline points="655.00,258.00 661.00,249.00 667.00,258.00" fill="none" stroke="#9DBDD7" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M32 305 L1048 305" stroke="#36546B" stroke-width="1"/>
+<text x="32" y="349" text-anchor="start" font-size="17" font-weight="700" letter-spacing="1.25" fill="#70DFCA">03   /   FIRST  ·  OFFLINE</text>
+<text x="313" y="349" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="white">Review events</text>
+<path d="M464 342 L498 342" stroke="#70DFCA" stroke-width="2.6"/>
+<polyline points="489.00,348.00 498.00,342.00 489.00,336.00" fill="none" stroke="#70DFCA" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="519" y="349" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="white">Label the preceding 1 s</text>
+<path d="M758 342 L792 342" stroke="#70DFCA" stroke-width="2.6"/>
+<polyline points="783.00,348.00 792.00,342.00 783.00,336.00" fill="none" stroke="#70DFCA" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="812" y="349" text-anchor="start" font-size="19" font-weight="700" letter-spacing="0" fill="white">Reweight policy data</text>
+</svg>
